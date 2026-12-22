@@ -1,0 +1,15 @@
+{
+  "name": "figala-nitro",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "nitro build",
+    "dev": "nitro dev",
+    "start": "node .output/server/index.mjs"
+  },
+  "devDependencies": {
+    "h3": "^1.15.4",
+    "nitropack": "^2.13.6"
+  },
+  "engines": { "node": "24" }
+}

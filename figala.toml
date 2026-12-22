@@ -1,0 +1,10 @@
+# Nitro on Figala: the node-server output (the default preset). Every push deploys.
+"$schema" = "https://figala.dev/schema/figala.json"
+
+[services.web]
+primary = true
+start = "node .output/server/index.mjs"
+health = "/health"
+
+[services.web.env]
+HOST = "0.0.0.0"
